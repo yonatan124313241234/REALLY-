@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f2fe"/>
+      <stop offset="100%" stop-color="#4facfe"/>
+    </linearGradient>
+    <linearGradient id="badgeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff0050"/>
+      <stop offset="100%" stop-color="#ff4071"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#1e1b18" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <!-- Main Circle Background -->
+  <circle cx="60" cy="60" r="54" fill="url(#bgGrad)" stroke="#1e1b18" stroke-width="5" filter="url(#shadow)"/>
+  <!-- User Head & Shoulders -->
+  <circle cx="56" cy="46" r="18" fill="#ffffff" stroke="#1e1b18" stroke-width="4"/>
+  <path d="M26 94 C26 74, 40 68, 56 68 C72 68, 86 74, 86 94 Z" fill="#ffffff" stroke="#1e1b18" stroke-width="4"/>
+  <!-- Follow Plus Badge -->
+  <circle cx="88" cy="84" r="22" fill="url(#badgeGrad)" stroke="#1e1b18" stroke-width="4"/>
+  <line x1="88" y1="72" x2="88" y2="96" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+  <line x1="76" y1="84" x2="100" y2="84" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+</svg>
